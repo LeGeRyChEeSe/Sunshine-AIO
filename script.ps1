@@ -18,7 +18,7 @@ Set-StrictMode -Version Latest
 # Initialize global variables
 $script:LogFile = Join-Path $env:TEMP "sunshine_aio_$(Get-Date -Format 'yyyyMMdd_HHmmss').log"
 $script:ProgressActivity = "Installing Sunshine-AIO"
-$script:ScriptUrl = "https://legerychese.github.io/script.ps1"
+$script:ScriptUrl = "https://raw.githubusercontent.com/LeGeRyChEeSe/Sunshine-AIO/main/script.ps1"
 $script:AllowGitUpdates = $true  # Controls whether git pull operations are allowed
 
 # Utility Functions

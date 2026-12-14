@@ -14,7 +14,7 @@
 [![License](https://img.shields.io/github/license/LeGeRyChEeSe/Sunshine-AIO?color=green)](LICENSE)
 [![Last Commit](https://img.shields.io/github/last-commit/LeGeRyChEeSe/Sunshine-AIO)](https://github.com/LeGeRyChEeSe/Sunshine-AIO/commits/main)
 [![HDR](https://img.shields.io/badge/HDR-Supported-brightgreen)](../../wiki/HDR-Configuration)
-[![Website](https://img.shields.io/badge/Website-sunshine--aio.com-ff6b35)](https://sunshine-aio.com)
+[![Installer](https://img.shields.io/badge/Installer-script.ps1-blue)](https://raw.githubusercontent.com/LeGeRyChEeSe/Sunshine-AIO/main/script.ps1)
 
 **🎮 The Ultimate Sunshine Streaming Setup Tool for Windows 10/11**
 
@@ -40,7 +40,7 @@
 </div>
 
 ```powershell
-irm https://sunshine-aio.com/script.ps1 | iex
+irm https://raw.githubusercontent.com/LeGeRyChEeSe/Sunshine-AIO/main/script.ps1 | iex
 ```
 
 ### 📋 **Installation Steps:**
@@ -59,7 +59,7 @@ irm https://sunshine-aio.com/script.ps1 | iex
 > **If you have a previous version of Sunshine-AIO installed:**
 > 
 > 1. **🗑️ Delete the old Sunshine-AIO folder completely**
-> 2. **🔄 Run a fresh installation** using the PowerShell command above: `irm https://sunshine-aio.com/script.ps1 | iex`
+> 2. **🔄 Run a fresh installation** using the PowerShell command above: `irm https://raw.githubusercontent.com/LeGeRyChEeSe/Sunshine-AIO/main/script.ps1 | iex`
 > 3. **🚀 Launch the tool** using the new **"Sunshine-AIO"** shortcut located at the root of the program folder
 > 
 > **⚡ This procedure only needs to be done once!** Future updates will be automatically handled when you launch the program - no user action required.
@@ -199,8 +199,8 @@ compile_executable.bat
 
 **[🛠️ Troubleshooting Guide](../../wiki/Troubleshooting)** • [📋 Check Existing Issues](https://github.com/LeGeRyChEeSe/Sunshine-AIO/issues) • [🆕 Report New Issue](https://github.com/LeGeRyChEeSe/Sunshine-AIO/issues/new)
 
-### 🌐 **Official Website**
-**[sunshine-aio.com](https://sunshine-aio.com)**
+### 🌐 **Official Installer**
+`irm https://raw.githubusercontent.com/LeGeRyChEeSe/Sunshine-AIO/main/script.ps1 | iex`
 
 </div>
 
